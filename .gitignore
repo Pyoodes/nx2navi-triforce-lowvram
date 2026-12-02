@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# never commit game files or generated mods
+romfs/
+mods/
+*.zs
+*.bntx
+*.nsp
+*.nup
+*.xci
